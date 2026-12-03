@@ -1,0 +1,19 @@
+{
+    "model": "Context-Aware BERT",
+    "backbone": "bert-base-uncased",
+    "selected_context_column": "context_5",
+    "selected_context_size": 5,
+    "max_length": 256,
+    "truncation_strategy": "only_first",
+    "class_weighting": "balanced",
+    "class_weights": [
+        0.6243089832181639,
+        2.5111177288068296
+    ],
+    "learning_rate": 2e-05,
+    "batch_size": 32,
+    "num_epochs": 4,
+    "random_seed": 42,
+    "validation_macro_f1": 0.9089380621750364,
+    "evaluation_status": "Validation completed; test evaluation reserved for Step 6"
+}
