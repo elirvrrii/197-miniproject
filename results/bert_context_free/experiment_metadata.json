@@ -1,0 +1,17 @@
+{
+    "model": "Context-Free BERT",
+    "backbone": "bert-base-uncased",
+    "context_size": 0,
+    "max_length": 128,
+    "class_weighting": "balanced",
+    "class_weights": [
+        0.6243089832181639,
+        2.5111177288068296
+    ],
+    "learning_rate": 2e-05,
+    "batch_size": 32,
+    "num_epochs": 4,
+    "random_seed": 42,
+    "validation_macro_f1": 0.9019632440239964,
+    "evaluation_status": "Validation completed; test evaluation reserved for Step 6"
+}
