@@ -12,6 +12,6 @@
     "batch_size": 32,
     "num_epochs": 4,
     "random_seed": 42,
-    "validation_macro_f1": 0.9019632440239964,
+    "validation_macro_f1": 0.9119659112918845,
     "evaluation_status": "Validation completed; test evaluation reserved for Step 6"
 }

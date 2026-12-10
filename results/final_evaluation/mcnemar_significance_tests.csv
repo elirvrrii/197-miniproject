@@ -1,4 +1,4 @@
 Comparison,Both Correct,TF-IDF Only Correct,Context-Free BERT Only Correct,Both Wrong,Statistic,p-value,Significant (alpha=0.05),Context-Aware BERT Only Correct
-TF-IDF vs. Context-Free BERT,4890,100.0,240.0,195,56.826470588235296,4.7601556677265023e-14,True,
-Context-Free BERT vs. Context-Aware BERT,5041,,89.0,213,0.21052631578947367,0.6463551955394902,False,82.0
-TF-IDF vs. Context-Aware BERT,4874,116.0,,186,47.73698630136986,4.874089159264762e-12,True,249.0
+TF-IDF vs. Context-Free BERT,4893,97.0,245.0,190,63.18421052631579,1.8825137576659767e-15,True,
+Context-Free BERT vs. Context-Aware BERT,5084,,54.0,232,0.0,1.0,False,55.0
+TF-IDF vs. Context-Aware BERT,4891,99.0,,187,63.12391930835735,1.9410263708645886e-15,True,248.0

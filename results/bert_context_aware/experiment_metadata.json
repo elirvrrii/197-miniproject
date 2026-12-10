@@ -1,8 +1,10 @@
 {
     "model": "Context-Aware BERT",
     "backbone": "bert-base-uncased",
-    "selected_context_column": "context_5",
-    "selected_context_size": 5,
+    "selected_context_column": "context_2",
+    "selected_context_size": 2,
+    "best_model_path": "C:\\Users\\LOQ\\Documents\\geli\\197-miniproject\\models\\bert_context_aware\\best_model",
+    "decision_threshold": 0.76,
     "max_length": 256,
     "truncation_strategy": "only_first",
     "class_weighting": "balanced",
@@ -14,6 +16,6 @@
     "batch_size": 32,
     "num_epochs": 4,
     "random_seed": 42,
-    "validation_macro_f1": 0.9089380621750364,
+    "validation_macro_f1": 0.9091868131868132,
     "evaluation_status": "Validation completed; test evaluation reserved for Step 6"
 }
