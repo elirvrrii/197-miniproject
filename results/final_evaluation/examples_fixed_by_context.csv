@@ -1,133 +1,170 @@
 match_id,context_2,toxicity_binary,target_utterance,tfidf_pred,context_free_pred,context_aware_pred,context_aware_prob
 48,"[PREVIOUS] this pudge [SEPA] is amazing
-[TARGET] kill yourself [SEPA] that tree is always out of position",1,kill yourself [SEPA] that tree is always out of position,0,0,1,0.894564
-115,"[PREVIOUS] gg
-[TARGET] fairly easy internet multiplayer videogame enviroment",0,fairly easy internet multiplayer videogame enviroment,0,1,0,0.3104214
-160,"[PREVIOUS] gg
-[TARGET] fuaskf",1,fuaskf,0,0,1,0.83258444
-169,[TARGET] is qop crying,1,is qop crying,1,0,1,0.78765047
+[TARGET] kill yourself [SEPA] that tree is always out of position",1,kill yourself [SEPA] that tree is always out of position,0,0,1,0.9210089
+48,"[PREVIOUS] kill yourself [SEPA] that tree is always out of position
+[PREVIOUS] yup when I had no items fuck face
+[TARGET] sure kid",1,sure kid,1,0,1,0.9453222
+69,[TARGET] 5 bkbs holy shit [SEPA] try is hard,0,5 bkbs holy shit [SEPA] try is hard,1,1,0,0.106176816
+160,"[PREVIOUS] Xdd
+[TARGET] surprise mothercukeer",1,surprise mothercukeer,0,0,1,0.91091233
 188,"[PREVIOUS] wr noob [SEPA] ez mid
-[TARGET] 1 vs 4 in mid",1,1 vs 4 in mid,0,0,1,0.7639933
-315,"[PREVIOUS] only said it so we would stay
-[PREVIOUS] 
-[TARGET] SPECTRE [SEPA] BLASPHEMY",0,SPECTRE [SEPA] BLASPHEMY,0,1,0,0.04854865
+[PREVIOUS] 1 vs 4 in mid
+[TARGET] cough scoreboard.",0,cough scoreboard.,0,1,0,0.34176713
+295,[TARGET] you fk backtrack dagon and rocket and ulti me after,1,you fk backtrack dagon and rocket and ulti me after,0,0,1,0.98355883
+305,"[PREVIOUS] gg
+[PREVIOUS] gg wp
+[TARGET] great blowjob",0,great blowjob,0,1,0,0.19429776
+318,"[PREVIOUS] end pls [SEPA] nobo team [SEPA] wtf
+[PREVIOUS] win pls [SEPA] clinkz
+[TARGET] fuycku",1,fuycku,0,0,1,0.95375586
+318,"[PREVIOUS] REPORT CLINKZ
+[TARGET] report wr [SEPA] acc buyer",1,report wr [SEPA] acc buyer,1,0,1,0.9513034
+318,"[PREVIOUS] worth 500$
+[PREVIOUS] yea keep talking [SEPA] trash talk
+[TARGET] acc buyer? [SEPA] kek",1,acc buyer? [SEPA] kek,1,0,1,0.99034226
+318,"[PREVIOUS] am
+[PREVIOUS] account buyer
+[TARGET] how much ur account",1,how much ur account,1,0,1,0.9685759
+346,"[PREVIOUS] i wish i had a team
+[PREVIOUS] to much for that huh
+[TARGET] bully sf liek bully blind kid [SEPA] bully sf [SEPA] like bully blind kid [SEPA] its not good",0,bully sf liek bully blind kid [SEPA] bully sf [SEPA] like bully blind kid [SEPA] its not good,0,1,0,0.2977487
+421,"[PREVIOUS] sun [SEPA] papi [SEPA] ecchi
+[PREVIOUS] i'm your papi
+[TARGET] phub [SEPA] do u guys have a squeaker on ur team? [SEPA] because we do and he is a mad one",0,phub [SEPA] do u guys have a squeaker on ur team? [SEPA] because we do and he is a mad one,1,1,0,0.28847158
 421,"[PREVIOUS] lmfao [SEPA] this sk [SEPA] plz report this anti gamer
 [PREVIOUS] ya sorry for your sk
-[TARGET] 1 kill, and 2 assists in 33 minutes",1,"1 kill, and 2 assists in 33 minutes",1,0,1,0.64154047
-421,"[PREVIOUS] o but dont worry he is really good at farming
-[PREVIOUS] yeah only took him 25 mins [SEPA] to come out of the jungle
-[TARGET] now he is in urs",0,now he is in urs,0,1,0,0.006336411
-453,"[PREVIOUS] well [SEPA] u need to die so [SEPA] ya
-[PREVIOUS] noob
-[TARGET] 130cannot count? [SEPA] dumb",1,130cannot count? [SEPA] dumb,0,0,1,0.77340275
-470,"[PREVIOUS] this es
-[TARGET] my sf feed fb [SEPA] and said [SEPA] this is my bad [SEPA] lol [SEPA] 1/5 in 13mins [SEPA] this is my bad",1,my sf feed fb [SEPA] and said [SEPA] this is my bad [SEPA] lol [SEPA] 1/5 in 13mins [SEPA] this is my bad,1,0,1,0.98551977
+[TARGET] 1 kill, and 2 assists in 33 minutes",1,"1 kill, and 2 assists in 33 minutes",1,0,1,0.81709635
+449,[TARGET] u guys are annoying lol,0,u guys are annoying lol,0,1,0,0.01233925
+453,"[PREVIOUS] o0o?
+[PREVIOUS] = =?
+[TARGET] rich dont need to die?",0,rich dont need to die?,0,1,0,0.30653
+453,"[PREVIOUS] ?
+[PREVIOUS] rich?? [SEPA] 100 coin rich? [SEPA] idiot?
+[TARGET] ? [SEPA] kids?",1,? [SEPA] kids?,1,0,1,0.9626733
 478,"[PREVIOUS] dont know
 [PREVIOUS] my bad
-[TARGET] gg [SEPA] nooooob razor",1,gg [SEPA] nooooob razor,0,0,1,0.9784818
-495,"[PREVIOUS] lol
-[PREVIOUS] ur fucking terrible
-[TARGET] 1st pick injoker :(",0,1st pick injoker :(,0,1,0,0.22481667
-615,"[PREVIOUS] np [SEPA] commend me :)
-[PREVIOUS] sorry for the sf
-[TARGET] hes a douche",0,hes a douche,0,1,0,0.2781162
+[TARGET] gg [SEPA] nooooob razor",1,gg [SEPA] nooooob razor,0,0,1,0.94084996
+479,"[PREVIOUS] ggwp
+[PREVIOUS] NC RAIJIN
+[TARGET] ,,l,, [SEPA] pause my ass [SEPA] we want to win",1,",,l,, [SEPA] pause my ass [SEPA] we want to win",1,0,1,0.9687317
+495,"[PREVIOUS] rekt
+[PREVIOUS] HAHAHA
+[TARGET] Anyone can buy an account",1,Anyone can buy an account,0,0,1,0.9452361
+501,"[PREVIOUS] stupid player
+[PREVIOUS] haha [SEPA] comback ?
+[TARGET] account buyer i think",1,account buyer i think,1,0,1,0.9844993
+561,[TARGET] suck on my salty jib,1,suck on my salty jib,1,0,1,0.98659736
+626,"[PREVIOUS] HAI [SEPA] AM [SEPA] CAO NI MA [SEPA] LAPSAP [SEPA] YOU [SEPA] MOST
+[TARGET] u lucky my cm pure reatrd",1,u lucky my cm pure reatrd,0,0,1,0.98665917
 691,"[PREVIOUS] more focus
-[TARGET] WAS IT WORTH IT? [SEPA] god damn baboons",0,WAS IT WORTH IT? [SEPA] god damn baboons,0,1,0,0.42857912
-728,[TARGET] report tinker pls [SEPA] nmooob,1,report tinker pls [SEPA] nmooob,0,0,1,0.86796993
-817,"[PREVIOUS] well played
-[TARGET] alch u happy ur first win in 30 games",0,alch u happy ur first win in 30 games,0,1,0,0.012561655
-817,"[PREVIOUS] ggwp
-[PREVIOUS] noobs
-[TARGET] ya cheeky modafuka [SEPA] :D [SEPA] howd u like",1,ya cheeky modafuka [SEPA] :D [SEPA] howd u like,0,0,1,0.7053294
-892,"[PREVIOUS] GET ME FUCKING CHICK
-[PREVIOUS] FOR RAPIER
-[TARGET] just report this [SEPA] ...",1,just report this [SEPA] ...,0,0,1,0.7220122
+[TARGET] WAS IT WORTH IT? [SEPA] god damn baboons",0,WAS IT WORTH IT? [SEPA] god damn baboons,0,1,0,0.18199778
+728,[TARGET] easy mid report pls,1,easy mid report pls,0,0,1,0.89587367
+728,[TARGET] report tinker pls [SEPA] nmooob,1,report tinker pls [SEPA] nmooob,0,0,1,0.8178075
+745,[TARGET] FOR THE SON [SEPA] OF GOD [SEPA] ALL THE FCKING [SEPA] JUNGLE [SEPA] ITS WARDED,1,FOR THE SON [SEPA] OF GOD [SEPA] ALL THE FCKING [SEPA] JUNGLE [SEPA] ITS WARDED,1,0,1,0.95093083
+808,"[PREVIOUS] where's your dr
+[PREVIOUS] arrow na
+[TARGET] its in my cock [SEPA] wanna see?",1,its in my cock [SEPA] wanna see?,1,0,1,0.9270858
+890,"[PREVIOUS] door [SEPA] sorry
+[TARGET] wtf? you dont live with your mum",0,wtf? you dont live with your mum,0,1,0,0.49437758
+892,"[PREVIOUS] :D [SEPA] smart fatty [SEPA] pls no
+[PREVIOUS] seriously [SEPA] :D
+[TARGET] wr just 2 bad..",0,wr just 2 bad..,0,1,0,0.01041194
+905,"[PREVIOUS] so [SEPA] cry
+[PREVIOUS] sniper unpause ?
+[TARGET] you pause your mom",1,you pause your mom,1,0,1,0.878287
+931,"[PREVIOUS] y dazzle
+[TARGET] cuz ur a slut",0,cuz ur a slut,0,1,0,0.019451067
+931,"[PREVIOUS] u lost them the game necro
+[PREVIOUS] ember is ruling and u sucking necro
+[TARGET] GOOD ITEM BUT NO USE BRAIN",1,GOOD ITEM BUT NO USE BRAIN,0,0,1,0.98396075
+948,"[PREVIOUS] We hve brain [SEPA] dota not chest [SEPA] u party [SEPA] still not teamwork
+[PREVIOUS] pinoy gaming style
+[TARGET] GG boys [SEPA] intro idiot [SEPA] talk what before? [SEPA] book party",0,GG boys [SEPA] intro idiot [SEPA] talk what before? [SEPA] book party,1,1,0,0.5880174
 960,"[PREVIOUS] retard
 [PREVIOUS] ES [SEPA] A FREAKING KEYBOARD WARRIOR
-[TARGET] BUY ACC THEN FEEL LIKE A PRO [SEPA] NC [SEPA] HAHAH [SEPA] WTF",1,BUY ACC THEN FEEL LIKE A PRO [SEPA] NC [SEPA] HAHAH [SEPA] WTF,0,0,1,0.64648026
+[TARGET] BUY ACC THEN FEEL LIKE A PRO [SEPA] NC [SEPA] HAHAH [SEPA] WTF",1,BUY ACC THEN FEEL LIKE A PRO [SEPA] NC [SEPA] HAHAH [SEPA] WTF,0,0,1,0.90852827
+1050,"[PREVIOUS] ok ty mark
+[PREVIOUS] haha
+[TARGET] die 20 times",1,die 20 times,0,0,1,0.95571184
+1127,"[PREVIOUS] gg
+[PREVIOUS] gg
+[TARGET] gg just end [SEPA] can't carry these idiots hard enough [SEPA] wp ember",1,gg just end [SEPA] can't carry these idiots hard enough [SEPA] wp ember,0,0,1,0.96464723
 1149,"[PREVIOUS] 2 ez
 [PREVIOUS] lol
-[TARGET] can u speak eng?",1,can u speak eng?,1,0,1,0.81149346
-1161,[TARGET] worth it,0,worth it,0,1,0,0.39517593
-1187,"[PREVIOUS] really veno [SEPA] lol
-[PREVIOUS] lol
-[TARGET] lose but mad",0,lose but mad,1,1,0,0.15047711
-1229,[TARGET] 1 2 3 4 5,0,1 2 3 4 5,0,1,0,0.022950094
-1229,"[PREVIOUS] 1 2 3 4 5
-[PREVIOUS] g [SEPA] GG
-[TARGET] cant even last hit towers [SEPA] lmfao [SEPA] am 3.2k mmr Lmfao",0,cant even last hit towers [SEPA] lmfao [SEPA] am 3.2k mmr Lmfao,0,1,0,0.21618308
-1341,[TARGET] worth?,0,worth?,0,1,0,0.49070504
-1412,[TARGET] gang 0 [SEPA] mirana,0,gang 0 [SEPA] mirana,0,1,0,0.10707949
+[TARGET] can u speak eng?",1,can u speak eng?,1,0,1,0.7988035
+1187,[TARGET] I THOUGHT ITS A CREEP [SEPA] FCKING AXE [SEPA] SORRY,1,I THOUGHT ITS A CREEP [SEPA] FCKING AXE [SEPA] SORRY,1,0,1,0.95579994
+1229,[TARGET] 1 2 3 4 5,0,1 2 3 4 5,0,1,0,0.060244787
+1231,[TARGET] oh lord [SEPA] 4k game [SEPA] never end,0,oh lord [SEPA] 4k game [SEPA] never end,0,1,0,0.14989886
+1246,"[PREVIOUS] use 3rd skill [SEPA] dont talk plz [SEPA] Really? [SEPA] lets talk?
+[PREVIOUS] EALLY? [SEPA] PAKYU
+[TARGET] fiuck you",1,fiuck you,1,0,1,0.975689
+1401,"[PREVIOUS] plant?
+[PREVIOUS] where ur team
+[TARGET] feeding neutrals?",0,feeding neutrals?,1,1,0,0.39001492
+1434,"[PREVIOUS] i lov your shackels
+[TARGET] i love you mom [SEPA] ops",1,i love you mom [SEPA] ops,1,0,1,0.91889924
 1449,"[PREVIOUS] lol
 [PREVIOUS] cry viper
-[TARGET] cry ? for 6-1 ? hahaha",0,cry ? for 6-1 ? hahaha,0,1,0,0.13697603
-1449,[TARGET] WORTH IT,0,WORTH IT,0,1,0,0.39517593
-1486,"[PREVIOUS] blame team
-[PREVIOUS] GG
-[TARGET] wp injoker",0,wp injoker,0,1,0,0.2278985
+[TARGET] cry ? for 6-1 ? hahaha",0,cry ? for 6-1 ? hahaha,0,1,0,0.047221556
+1467,"[PREVIOUS] FUCK YOU ALCH [SEPA] PICK ALCH EZ MMR?
+[TARGET] account buyer [SEPA] probably",1,account buyer [SEPA] probably,1,0,1,0.9899361
 1486,"[PREVIOUS] wp injoker
 [PREVIOUS] GG [SEPA] GG [SEPA] GG [SEPA] GG [SEPA] GG [SEPA] TECHIES IS FUN
-[TARGET] 4-2 [SEPA] thailand",0,4-2 [SEPA] thailand,0,1,0,0.21627264
+[TARGET] 4-2 [SEPA] thailand",0,4-2 [SEPA] thailand,0,1,0,0.17913584
 1504,"[PREVIOUS] lel
-[TARGET] gg wp [SEPA] i give up [SEPA] i delete this game",0,gg wp [SEPA] i give up [SEPA] i delete this game,0,1,0,0.006904182
+[TARGET] gg wp [SEPA] i give up [SEPA] i delete this game",0,gg wp [SEPA] i give up [SEPA] i delete this game,0,1,0,0.008575125
 1509,"[PREVIOUS] gg wp
 [PREVIOUS] gg
-[TARGET] hate this game",0,hate this game,1,1,0,0.20935634
-1530,"[PREVIOUS] yo sf
-[PREVIOUS] i like ur stream
-[TARGET] Valar Morghulis Japan Kappa",0,Valar Morghulis Japan Kappa,0,1,0,0.20754889
-1628,"[PREVIOUS] )
-[PREVIOUS] fucking sniper [SEPA] report lina [SEPA] 0-9 [SEPA] 1-5
-[TARGET] Worth?",0,Worth?,0,1,0,0.45102087
+[TARGET] hate this game",0,hate this game,1,1,0,0.19921467
+1532,"[PREVIOUS] :D
+[TARGET] eze",0,eze,0,1,0,0.5356498
+1532,"[PREVIOUS] its just a bad joke [SEPA] 4 people farming on their lanes....impressive
+[TARGET] can u report this game ruiner sd ?",0,can u report this game ruiner sd ?,1,1,0,0.25046405
+1628,"[PREVIOUS] EZ MİD [SEPA] NOOB snip
+[PREVIOUS] first blodd sf [SEPA] vs sniper [SEPA] rly?
+[TARGET] u are scum",0,u are scum,1,1,0,0.5905218
+1646,"[PREVIOUS] ez [SEPA] GG [SEPA] GG WP [SEPA] ez top
+[PREVIOUS] hahaha
+[TARGET] SAD TEAM",1,SAD TEAM,1,0,1,0.83227944
+1739,"[PREVIOUS] fuck
+[TARGET] kabobobo nyu",0,kabobobo nyu,0,1,0,0.3215047
 1835,"[PREVIOUS] REPORTED
 [PREVIOUS] joke
-[TARGET] joke lang yun",0,joke lang yun,0,1,0,0.33170617
-1835,"[PREVIOUS] pudge?
-[PREVIOUS] pudge or paper??
-[TARGET] mid more [SEPA] tbd dog",0,mid more [SEPA] tbd dog,1,1,0,0.48694625
-1841,"[PREVIOUS] jugg? [SEPA] now diam already?> [SEPA] act throw? [SEPA] hi noob jugg [SEPA] just not bark?
-[PREVIOUS] i reprot jug
-[TARGET] He so strong bark [SEPA] this jugg [SEPA] no throw [SEPA] also 0-3",1,He so strong bark [SEPA] this jugg [SEPA] no throw [SEPA] also 0-3,0,0,1,0.987188
-1847,"[PREVIOUS] nah
-[PREVIOUS] np u have the basics down [SEPA] you're almost a good np
-[TARGET] just dont feed a million treants next time",0,just dont feed a million treants next time,0,1,0,0.095933646
-1861,"[PREVIOUS] do u think [SEPA] ur chuck norris [SEPA] or something? [SEPA] XD
-[PREVIOUS] hey i will share the -25 mmr with u
-[TARGET] lol sf must be so bitter",0,lol sf must be so bitter,0,1,0,0.015859362
-1942,"[PREVIOUS] free mmr
-[PREVIOUS] tuskar noob [SEPA] muted.
-[TARGET] tuskar sucka ma deek",1,tuskar sucka ma deek,0,0,1,0.98542434
-2083,"[PREVIOUS] 4k6?
-[PREVIOUS] huauha
-[TARGET] oh sorry [SEPA] i'm just 3k [SEPA] sorry 4k6 mmr",0,oh sorry [SEPA] i'm just 3k [SEPA] sorry 4k6 mmr,0,1,0,0.33207384
-2097,"[PREVIOUS] pem nivel 1 xD
-[TARGET] invoker de adorno",0,invoker de adorno,0,1,0,0.32991055
-2269,[TARGET] ebaniy daun [SEPA] shas bi v 4k pati mmchike kontr pikat storma [SEPA] sin blyadi [SEPA] bedzmozgliy,0,ebaniy daun [SEPA] shas bi v 4k pati mmchike kontr pikat storma [SEPA] sin blyadi [SEPA] bedzmozgliy,0,1,0,0.20629288
-2270,[TARGET] this bloodseeker is so bad [SEPA] and you guys are struggling. lol,1,this bloodseeker is so bad [SEPA] and you guys are struggling. lol,1,0,1,0.76932114
-2287,"[PREVIOUS] noob [SEPA] ./.
-[PREVIOUS] SONS OF BITCHES, cant even win gracefully
-[TARGET] no the condom lost [SEPA] the one your parents used",1,no the condom lost [SEPA] the one your parents used,0,0,1,0.7101426
-2345,"[PREVIOUS] 4 bounces
-[PREVIOUS] LOOOL
-[TARGET] my score is sick",0,my score is sick,1,1,0,0.17421976
-2357,"[PREVIOUS] our net sucks here so haf to use wtfast
-[PREVIOUS] hey wats taht name pudge?
-[TARGET] where the hell r u guys",1,where the hell r u guys,0,0,1,0.96059215
-2357,"[PREVIOUS] why?
-[PREVIOUS] i'm just asking ..
-[TARGET] Sri Lanka?",0,Sri Lanka?,0,1,0,0.03505603
-2455,"[PREVIOUS] u know him?
-[TARGET] yes, hes braindead",1,"yes, hes braindead",0,0,1,0.5274949
-2711,"[PREVIOUS] ?
-[TARGET] feed )",1,feed ),1,0,1,0.9462477
+[TARGET] joke lang yun",0,joke lang yun,0,1,0,0.6821362
+1847,"[PREVIOUS] andu really afk famr and made us lose
+[PREVIOUS] are we talking about tree or np?
+[TARGET] your sb showed your selfish ness",0,your sb showed your selfish ness,1,1,0,0.22065401
+1861,"[PREVIOUS] where u going omni [SEPA] theres candy at the top of the ramp [SEPA] free candy
+[TARGET] damn techies",0,damn techies,0,1,0,0.5431432
+2102,"[PREVIOUS] Fuckyou too :) [SEPA] Fair?
+[PREVIOUS] ^^
+[TARGET] Pro last picker ever. [SEPA] GG FV",0,Pro last picker ever. [SEPA] GG FV,0,1,0,0.12019961
+2175,"[PREVIOUS] yes report this fucking chen
+[PREVIOUS] DD
+[TARGET] report fkng riki picker",1,report fkng riki picker,0,0,1,0.83814603
+2180,[TARGET] rubick,0,rubick,1,1,0,0.11507034
+2187,[TARGET] top [SEPA] feed bro,0,top [SEPA] feed bro,0,1,0,0.44119367
+2215,[TARGET]  [SEPA] putin and vodka,0, [SEPA] putin and vodka,0,1,0,0.06373607
+2270,[TARGET] this bloodseeker is so bad [SEPA] and you guys are struggling. lol,1,this bloodseeker is so bad [SEPA] and you guys are struggling. lol,1,0,1,0.8704731
+2287,"[PREVIOUS] SONS OF BITCHES, cant even win gracefully
+[PREVIOUS] no the condom lost [SEPA] the one your parents used
+[TARGET] dooms mom n ursaz dad produced these things [SEPA] LOL",1,dooms mom n ursaz dad produced these things [SEPA] LOL,1,0,1,0.9491034
+2345,[TARGET] feeding on purpose?,1,feeding on purpose?,1,0,1,0.8750008
+2455,[TARGET] DASjklpfsegscg][ [SEPA] FKINNNNNNNNN MEDUSAAAAAA [SEPA] fjuck uuuuuu,1,DASjklpfsegscg][ [SEPA] FKINNNNNNNNN MEDUSAAAAAA [SEPA] fjuck uuuuuu,1,0,1,0.79946357
+2532,"[PREVIOUS] 1-7 carry is flaming and blaming others :-D wtf game :-D
+[PREVIOUS] and highest pts in dota 2 [SEPA] lion the slayer
+[TARGET] lion the hope of slovakia [SEPA] in pro dota [SEPA] he just say ''i best player in slovakia'' and gonna 4 his dream [SEPA] krch sin derma zaruinil",1,lion the hope of slovakia [SEPA] in pro dota [SEPA] he just say ''i best player in slovakia'' and gonna 4 his dream [SEPA] krch sin derma zaruinil,0,0,1,0.90836245
+2621,[TARGET] try hard more plz,1,try hard more plz,1,0,1,0.90615094
 2711,"[PREVIOUS] gj
-[TARGET] what a player",0,what a player,0,1,0,0.048868816
-2996,"[PREVIOUS] 55 sec [SEPA] let us play
-[TARGET] ebalo [SEPA] shdi davay",0,ebalo [SEPA] shdi davay,1,1,0,0.043442503
-3018,"[PREVIOUS] gg
-[PREVIOUS] gg wp
-[TARGET] wow such an easy game vs whiners",1,wow such an easy game vs whiners,1,0,1,0.5852185
-3031,[TARGET] 2k gold [SEPA] lol,0,2k gold [SEPA] lol,0,1,0,0.37710288
-3031,"[PREVIOUS] 2k gold [SEPA] lol
-[PREVIOUS] 2k kunkka [SEPA] lol
-[TARGET] o-oh [SEPA] holy shit he has 3 crit [SEPA] silly kunka [SEPA] oh",1,o-oh [SEPA] holy shit he has 3 crit [SEPA] silly kunka [SEPA] oh,0,0,1,0.5236547
+[TARGET] what a player",0,what a player,0,1,0,0.7027338
+2727,[TARGET] thanks russia,1,thanks russia,0,0,1,0.9042071
+2877,[TARGET] recotnra izi ese mid [SEPA] reporten sf pelase [SEPA] muy mierda,1,recotnra izi ese mid [SEPA] reporten sf pelase [SEPA] muy mierda,1,0,1,0.9615598
+2911,"[PREVIOUS] End [SEPA] hahaha
+[PREVIOUS] brain dog [SEPA] random :)) [SEPA] i know [SEPA] 4k
+[TARGET] account buyers is real",1,account buyers is real,1,0,1,0.9225281
+2924,[TARGET] GG AM [SEPA] EZE GOLD,0,GG AM [SEPA] EZE GOLD,0,1,0,0.51034313
+2924,[TARGET] YA FUE [SEPA] EZE MID AND EZE TOP,0,YA FUE [SEPA] EZE MID AND EZE TOP,0,1,0,0.7440051
+2951,[TARGET] easy game for slardar,1,easy game for slardar,1,0,1,0.9541264
+3018,"[PREVIOUS] wow such an easy game vs whiners
+[PREVIOUS] FOR? O_O
+[TARGET] draft no skills",0,draft no skills,0,1,0,0.096194305
