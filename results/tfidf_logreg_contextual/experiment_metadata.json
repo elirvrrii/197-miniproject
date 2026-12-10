@@ -1,0 +1,10 @@
+{
+    "model": "Context-Aware TF-IDF + Logistic Regression",
+    "selected_context_column": "context_2",
+    "selected_context_size": 2,
+    "decision_threshold": 0.64,
+    "vectorizer": "FeatureUnion(word=(1,2), char_wb=(3,5))",
+    "class_weighting": "balanced",
+    "validation_macro_f1": 0.8259047527515433,
+    "evaluation_status": "Validation completed; test evaluation reserved for Step 6"
+}
